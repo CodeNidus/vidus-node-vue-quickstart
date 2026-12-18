@@ -26,8 +26,8 @@ app.post('/getToken', function (req, res) {
     user.token(username).then(response => {
         res.status(200).send(response)
     }, error => {
-        res.status(error?.status || 403).send({
-            message: error.message || error
+        res.status(error?.statusCode || error?.status || 403).send({
+            message: error?.body?.message || error?.message || error
         })
     })
 })
