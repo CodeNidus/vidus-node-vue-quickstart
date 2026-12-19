@@ -12,6 +12,8 @@ VIDUS_APP_ID=your_vidus_project_app_id
 VIDUS_APP_SECRET=your_vidus_project_secret_key
 ```
 
+Optional: to call a Vidus API other than the hosted one (`https://api.vidus.app`), for example one you run yourself, also set `VIDUS_API_PROTOCOL` (`http` or `https`), `VIDUS_API_HOST` and `VIDUS_API_PORT`. Leave them out to use the hosted API.
+
 `.env` is excluded from the image by `.dockerignore`, so the secrets are passed in at run time and never baked into the image.
 
 ## Run with Docker
