@@ -3,6 +3,7 @@ import App from "./App.vue"
 import { VidusCreator } from "vidus-vue"
 
 import userHelperTokenRequestHelper from "./utils/userToken"
+import appConfigs from "./configs"
 
 const videoconference = VidusCreator({
     overrides: {
@@ -11,7 +12,10 @@ const videoconference = VidusCreator({
                 request: userHelperTokenRequestHelper,
             }
         }
-    }
+    },
+    configs: {
+        ...appConfigs.vidus,
+    },
 })
 
 const app = createApp(App)
