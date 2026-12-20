@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "serve": "vue-cli-service serve",
+    "serve:prod": "node scripts/serve.js prod",
+    "serve:local": "node scripts/serve.js local",
     "build": "vue-cli-service build"
   },
   "dependencies": {
