@@ -76,6 +76,12 @@ Run the Fronted
 npm run serve
 ```
 
+Choose which Vidus services the app talks to:
+```
+npm run serve:prod   # hosted services (the default for npm run serve)
+npm run serve:local  # services on this machine (for example docker compose)
+```
+
 ### 4. Using the Video Conference
 Open the frontend in two or more multiple browsers
 Set your custom username by email format and get autorization token
